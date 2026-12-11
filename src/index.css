@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Qurova";
+  src: url("/fonts/Qurova-Light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Qurova";
+  src: url("/fonts/Qurova-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Qurova";
+  src: url("/fonts/Qurova-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Qurova";
+  src: url("/fonts/Qurova-SemiBold.otf") format("opentype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Qurova";
+  src: url("/fonts/Qurova-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-sans: "Qurova", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-serif: "Qurova", "Cormorant Garamond", Georgia, serif;
+
+  --color-ora-navy: #1e3b6d;
+  --color-ora-midnight: #14284b;
+  --color-ora-footer: #112447;
+  --color-ora-sage: #879f89;
+  --color-ora-sage-dark: #738b75;
+  --color-ora-sand: #e6e0d2;
+  --color-ora-cream: #f8f7f3;
+  --color-ora-offwhite: #faf9f5;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  .font-editorial {
+    font-family: var(--font-sans);
+  }
+}

@@ -1,0 +1,23 @@
+// Centralized contact & WhatsApp configuration for ORA Senior Care.
+// Replace WHATSAPP_NUMBER with your live 10-digit Indian mobile number prefixed by 91 (no + or spaces).
+export const CONTACT_CONFIG = {
+  brandName: 'ORA Senior Care',
+  whatsappNumber: '919840012345',
+  displayPhone: '+91 98400 12345',
+  email: 'care@oraseniorcare.com',
+  address: '14, Periyar EVR High Road, Vepery, Chennai, Tamil Nadu 600007',
+  shortLocation: 'Vepery, Chennai',
+  visitingHours: 'Open daily for family visits · 9:00 AM – 7:00 PM',
+  mapsUrl: 'https://maps.google.com/?q=Vepery,Chennai,Tamil+Nadu',
+}
+
+/**
+ * Builds a clean WhatsApp click-to-chat URL with pre-filled message text.
+ */
+export function buildWhatsAppUrl(message) {
+  const encoded = encodeURIComponent(
+    message ||
+      'Hello ORA Senior Care team, I would like to learn more about your assisted living residence and schedule a visit.'
+  )
+  return `https://wa.me/${CONTACT_CONFIG.whatsappNumber}?text=${encoded}`
+}
