@@ -5,10 +5,10 @@ export const CONTACT_CONFIG = {
   whatsappNumber: '917448518518',
   displayPhone: '+91 74485 18518',
   email: 'oraseniorcare@gmail.com',
-  address: '14, Periyar EVR High Road, Vepery, Chennai, Tamil Nadu 600007',
+  address: '84/1, Periyar Thidal, 50, EVK Sampath Salai, Mahaveer Colony, Vepery, Periamet, Chennai, Tamil Nadu 600007',
   shortLocation: 'Vepery, Chennai',
   visitingHours: 'Open daily for family visits · 9:00 AM – 7:00 PM',
-  mapsUrl: 'https://maps.google.com/?q=Vepery,Chennai,Tamil+Nadu',
+  mapsUrl: 'https://maps.google.com/?q=84/1,+Periyar+Thidal,+50,+EVK+Sampath+Salai,+Vepery,+Chennai,+Tamil+Nadu+600007',
 }
 
 /**
