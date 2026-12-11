@@ -2,9 +2,9 @@
 // Replace WHATSAPP_NUMBER with your live 10-digit Indian mobile number prefixed by 91 (no + or spaces).
 export const CONTACT_CONFIG = {
   brandName: 'ORA Senior Care',
-  whatsappNumber: '919840012345',
-  displayPhone: '+91 98400 12345',
-  email: 'care@oraseniorcare.com',
+  whatsappNumber: '917448518518',
+  displayPhone: '+91 74485 18518',
+  email: 'oraseniorcare@gmail.com',
   address: '14, Periyar EVR High Road, Vepery, Chennai, Tamil Nadu 600007',
   shortLocation: 'Vepery, Chennai',
   visitingHours: 'Open daily for family visits · 9:00 AM – 7:00 PM',

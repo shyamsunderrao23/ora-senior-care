@@ -224,7 +224,7 @@ export default function ContactSection() {
                   type="tel"
                   value={form.phone}
                   onChange={handleChange}
-                  placeholder="+91 98400 00000"
+                  placeholder="+91 74485 18518"
                   className="mt-2 w-full rounded-sm border border-[#14284b]/15 bg-[#faf9f5] px-4 py-3 text-sm text-[#14284b] placeholder:text-[#14284b]/35 focus:border-[#1e3b6d] focus:bg-white focus:outline-none transition"
                 />
               </div>
