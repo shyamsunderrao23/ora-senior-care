@@ -13,11 +13,11 @@ const SPACES = [
   },
   {
     num: '02',
-    title: 'Indoor Courtyard',
-    subtitle: 'Community gatherings & music evenings',
+    title: 'Community Lounge',
+    subtitle: 'Amphitheatre seating for gatherings & music evenings',
     image: '/images/space-courtyard.jpg',
     description:
-      'Softly lit indoor gathering spaces for morning filter coffee, Carnatic music evenings, and unhurried conversation.',
+      'Air-conditioned indoor gathering lounge with warm timber stepped seating for community activities, music, and family events.',
     span: 'lg:col-span-4',
     height: 'h-64 sm:h-72',
   },
@@ -43,11 +43,11 @@ const SPACES = [
   },
   {
     num: '05',
-    title: 'Dining Room',
-    subtitle: 'Fresh homestyle South Indian nutrition',
+    title: 'Hygienic Kitchen',
+    subtitle: 'Stainless-steel nutritionist-planned kitchen',
     image: '/images/space-dining.jpg',
     description:
-      'Sunlit communal dining where nutritionist-curated, freshly cooked meals bring residents together every day.',
+      'Spotless commercial-grade stainless-steel kitchen where balanced, freshly cooked meals are prepared daily for every resident.',
     span: 'lg:col-span-4',
     height: 'h-60 sm:h-68',
   },
